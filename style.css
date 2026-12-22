@@ -193,3 +193,7 @@ footer { padding: 28px 24px 56px; text-align: center; font-size: 16px; border-to
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* versions without an image sit in one column */
+.version.noimg { grid-template-columns: 1fr; max-width: 660px; }
+.hero { padding-bottom: 44px; }
